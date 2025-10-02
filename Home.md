@@ -3,13 +3,15 @@
 
 * Tap the "Delete" key or type **/firmament macros** to open the command macros/keybinds menu. You can add/change any that you want.
 
-* You can tap the "Y" key or type **/firmament sendcoords** to put up a waypoint for others to see.
+* Tap the "Y" key or type **/firmament sendcoords** to put up a waypoint for others to see.
 
-* Hover over an item in your inventory and tap the "G" key to look up that item on ah/bz.
+* Tap the "G" key to look up the hovered item on ah/bz.
 
 * When in your Garden, tap the "Right Shift" key to warp to a plot with a pest to kill them quickly.
 
 * When using the Ancestral Spade, tap the "TAB" key to warp to the nearest spot relative to the waypoint.
+
+* Tap the "F" key to fill your inventory with the hovered item from sacks.
 
 * You can use the number keybinds to swap armor sets in wardrobe, and even upgrade Chocolate Factory workers.
 
