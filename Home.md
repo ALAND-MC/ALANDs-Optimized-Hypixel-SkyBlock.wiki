@@ -13,6 +13,8 @@
 
 * Tap the "F" key to fill your inventory with the hovered item from sacks.
 
+* Tap the "R" key to repeat the most recent fusion in the fusion machine, and "T" to confirm it. This allows for very fast fusing!
+
 * You can use the number keybinds to swap armor sets in wardrobe, and even upgrade Chocolate Factory workers.
 
 * The BetterF3 mod was configured in a way to be as minimal as possible. If you want it to have more modules, you'll have to go to delete the config file to reset it. `%appdata% -> PrismLauncher -> instances -> ALAND's Optimized Hypixel SkyBlock 1.21.x -> .minecraft -> config -> Delete betterf3.json`
