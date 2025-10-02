@@ -1,4 +1,4 @@
-All the essentials that you need to know will be put here in a succinct manner:
+# Tips & Useful Info
 
 
 * Tap the "Delete" key or type **/firmament macros** to open the command macros/keybinds menu. You can add/change any that you want.
