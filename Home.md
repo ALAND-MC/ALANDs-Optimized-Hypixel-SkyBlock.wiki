@@ -1,6 +1,5 @@
 # Tips & Useful Info
 
-
 * Tap the "Delete" key or type **/firmament macros** to open the command macros/keybinds menu. You can add/change any that you want.
 
 * Tap the "Y" key or type **/firmament sendcoords** to put up a waypoint for others to see.
