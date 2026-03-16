@@ -14,6 +14,8 @@
 
 * Tap the "N" key to warp to your Barn while in the Garden. (serves as a backup keybind if you've set your home elsewhere in the Garden)
 
+* Tap the "F" key to quickly accept a visitor's offer while in the Garden.
+
 * Tap the "R" key to warp to a waypoint when doing the Mythological Ritual. (useful to get around quick -- can be changed in Options ➞ Controls ➞ Keybinds)
 
 * Tap the "F" key to warp to a rare mob when doing the Mythological Ritual. (useful for lootsharing Diana parties -- can be changed in Options ➞ Controls ➞ Keybinds)
