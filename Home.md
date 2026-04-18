@@ -16,9 +16,7 @@
 
 * Tap the "F" key to quickly accept a visitor's offer while in the Garden.
 
-* Tap the "R" key to warp to a waypoint when doing the Mythological Ritual. (useful to get around quick -- can be changed in Options ➞ Controls ➞ Keybinds)
-
-* Tap the "F" key to warp to a rare mob when doing the Mythological Ritual. (useful for lootsharing Diana parties -- can be changed in Options ➞ Controls ➞ Keybinds)
+* Tap the "R" key to warp to a waypoint when doing the Mythological Ritual. (useful to get around quick and supports rare mob warps too -- can be configured in /skyhanni)
 
 * Tap the "R" key to quickly answer incoming Abiphone calls. (especially useful for Hoppity)
 
