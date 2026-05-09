@@ -6,13 +6,13 @@
 
 * Tap the "G" key while hovering over an item with your mouse to look it up on ah/bz. Works for the Museum Overlay too! (very useful for when you want to buy/sell something or just look up the price)
 
-* Tap the "X" key to quickly warp to a plot with a pest in the Garden. (very useful for killing pests quickly)
+* Tap the "X" key to quickly warp to a plot with a pest in the Garden. (very useful for killing pests quickly, can be disabled in SkyHanni)
 
-* Tap the "V" key to quickly set your spawn/home in the Garden. (use this while farming before warping to kill pests to get back to farming quickly)
+* Tap the "V" key to quickly set your spawn/home in the Garden. (use this while farming before warping to kill pests to get back to farming quickly, can be disabled in SkyHanni)
 
-* Tap the "B" key to quickly warp back to your spawn/home you just set in the Garden via the keybind above. (especially useful when you're in a contest or just farming)
+* Tap the "B" key to quickly warp back to your spawn/home you just set in the Garden via the keybind above. (especially useful when you're in a contest or just farming, can be disabled in SkyHanni)
 
-* Tap the "N" key to warp to your Barn while in the Garden. (serves as a backup keybind if you've set your home elsewhere in the Garden)
+* Tap the "N" key to warp to your Barn while in the Garden. (serves as a backup keybind if you've set your home elsewhere in the Garden, can be disabled in SkyHanni)
 
 * Tap the "F" key to quickly accept a visitor's offer while in the Garden.
 
@@ -31,8 +31,6 @@
 * Tap the "X" key to quickly accept Trevor the Trapper's tasks and warp back to him while in the Mushroom Desert. (useful for grinding Pelts)
 
 * You can use the "WASD" keys to play the Snake/PlantBoy Advance game. (better than mouse clicks for more control)
-
-* Bingo players have a useful task display which can be toggled by holding the "SkyBlock Menu" item and tapping "Shift" when in hand. (useful to view progress without having to type /bingo)
 
 * You can hold the "Left ALT" key to peek at the chat and use the Scroll Wheel to scroll up while being able to move. (make sure to scroll back down or it will stay scrolled up)
 
