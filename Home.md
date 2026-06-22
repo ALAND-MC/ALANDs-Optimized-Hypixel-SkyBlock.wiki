@@ -1,12 +1,10 @@
 # Tips & Useful Info
 
-* Type **/firmament macros** to open the command macros/keybinds menu. You can add/remove any that you want. (very useful to access menus/warps without having to type)
+* Type **/skyocean keybinds** to open the command macros/keybinds menu. You can add/remove any that you want. (very useful to access menus/warps without having to type)
 
-* Tap the ";" key or type **/firmament sendcoords** to put up a waypoint for others to see. (very useful to let others know where you are)
+* Tap the ";" key or type **/sendcoords** to put up a waypoint for others to see. (very useful to let others know where you are)
 
 * Tap the "G" key while hovering over an item with your mouse to look it up on ah/bz. Works for the Museum Overlay too! (very useful for when you want to buy/sell something or just look up the price)
-
-* Tap the "X" key to quickly warp to a plot with a pest in the Garden. (very useful for killing pests quickly, can be disabled in SkyHanni)
 
 * Tap the "V" key to quickly set your spawn/home in the Garden. (use this while farming before warping to kill pests to get back to farming quickly, can be disabled in SkyHanni)
 
@@ -26,15 +24,13 @@
 
 * Tap the "R" key to repeat the most recent fusion in the fusion machine, and "T" to confirm it. (this allows for very fast fusing)
 
-* Tap the "Z" key to undo actions taken by the Block Zapper. (useful if you made a mistake)
-
 * Tap the "B" key while hovering over an item, then hover over another item in your hotbar and tap it again to set up a slot bind. To activate this slot bind//quick swap, hover over any of the two items and Shift Click it. (very useful in many cases, especially in Dungeons)
 
 * Tap the "X" key to quickly accept Trevor the Trapper's tasks and warp back to him while in the Mushroom Desert. (useful for grinding Pelts)
 
 * You can use the "WASD" keys to play the Snake/PlantBoy Advance game. (better than mouse clicks for more control)
 
-* You can hold the "Left ALT" key to peek at the chat and use the Scroll Wheel to scroll up while being able to move. (make sure to scroll back down or it will stay scrolled up)
+* You can hold the "Left ALT" key to peek at the chat.
 
 * Tap the number keys to swap armor sets in the Wardrobe and upgrade Chocolate Factory workers. (useful for quickly swapping sets or upgrading factory workers)
 
@@ -42,13 +38,11 @@
 
 * The BetterF3 mod was configured in a way to be as minimal as possible. If you want it to have more modules, you'll have to go delete the config file to reset it. `%appdata% ➞ PrismLauncher ➞ instances ➞ ALAND's Optimized Hypixel SkyBlock 1.21.x ➞ .minecraft ➞ config ➞ Delete betterf3.json`
 
-* If you play on a potato, try disabling some/all resource packs, deleting the Roughly Enough Items and REI Search Bar Calculations mod, and further lowering your graphical settings. P.S. Lag during game startup is to be expected, just give it a minute or two to load everything.
+* If you play on a potato, try disabling some/all resource packs and further lowering your graphical settings. P.S. Lag during game startup is to be expected, just give it a minute or two to load everything.
 
 * VSync is turned on to prevent screen tear artefacts and reduce resource usage, ensuring a smooth experience. You can disable it in the general Video Settings and by configuring the Dynamic FPS mod to turn it off everywhere.
 
 * Make sure you select the correct Java version and dedicate at least 4GB of RAM.
-
-* If you plan on using the Hypixel+ resource pack, then put this inside the JVM arguments field: **-Xss4M**
 
 * You can delete the config file of any mod in the modpack's "config" folder and replace it with your own. This way, you can transfer your own SkyHanni/Skyblocker/other settings over.
 
