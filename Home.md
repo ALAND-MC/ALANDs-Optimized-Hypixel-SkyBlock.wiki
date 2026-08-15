@@ -56,7 +56,7 @@
 
 * Tap the "U" key while hovering over an item to view its usages.
 
-* Tap the "A" key while viewing an item's recipe/usage to Go Back a step in the nested menus.
+* Tap the "X" key while viewing an item's recipe/usage to Go Back a step in the nested menus.
 
 * The BetterF3 mod was configured in a way to be as minimal as possible. If you want it to have more modules, you'll have to go delete the config file to reset it. `%appdata% ➞ PrismLauncher ➞ instances ➞ ALAND's Optimized Hypixel SkyBlock ➞ .minecraft ➞ config ➞ Delete betterf3.json`
 
