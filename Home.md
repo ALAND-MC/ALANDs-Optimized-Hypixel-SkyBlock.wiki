@@ -50,13 +50,11 @@
 
 * Tap the "X" key to Go Back within a menu that has sub pages. (useful for quickly exiting menus with a lot of nested pages)
 
-* Tap the "Z" key to quickly unequip your currenly equipped Pet. (if for some reason you want to unequip it)
+* Tap the "Z" key to quickly unequip your currently equipped Pet. (if for some reason you want to unequip it)
 
 * Tap the "R" key while hovering over an item to view its recipes.
 
 * Tap the "U" key while hovering over an item to view its usages.
-
-* Tap the "X" key while viewing an item's recipe/usage to Go Back a step in the nested menus.
 
 * The BetterF3 mod was configured in a way to be as minimal as possible. If you want it to have more modules, you'll have to go delete the config file to reset it. `%appdata% ➞ PrismLauncher ➞ instances ➞ ALAND's Optimized Hypixel SkyBlock ➞ .minecraft ➞ config ➞ Delete betterf3.json`
 
